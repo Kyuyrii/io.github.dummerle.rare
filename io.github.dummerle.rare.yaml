@@ -1,16 +1,16 @@
 id: io.github.dummerle.rare
 runtime: org.kde.Platform
-runtime-version: '6.10'
+runtime-version: '6.11'
 sdk: org.kde.Sdk
 base: io.qt.PySide.BaseApp
-base-version: '6.10'
+base-version: '6.11'
 cleanup-commands:
   - /app/cleanup-BaseApp.sh
 build-options:
   env:
     BASEAPP_REMOVE_WEBENGINE: '1'
     BASEAPP_DISABLE_NUMPY: '1'
-    SETUPTOOLS_SCM_PRETEND_VERSION: '1.12.0.178'
+    SETUPTOOLS_SCM_PRETEND_VERSION: '1.12.0.247'
 command: rare
 finish-args:
   - --share=ipc
@@ -45,8 +45,8 @@ modules:
       - python3 setup.py bdist_wheel
       - python3 -m installer -p ${FLATPAK_DEST} dist/*.whl
 
-      - sed -i s/Icon=rare/Icon=io\.github\.dummerle\.rare/g misc/rare.desktop
-      - install -Dm644 misc/rare.desktop
+      - sed -i s/Icon=rare/Icon=io\.github\.dummerle\.rare/g packaging/rare.desktop
+      - install -Dm644 packaging/rare.desktop
           ${FLATPAK_DEST}/share/applications/io.github.dummerle.rare.desktop
       - install -Dm644 rare/resources/images/Rare.svg
           ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/io.github.dummerle.rare.svg
@@ -55,8 +55,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/RareDevs/Rare.git
-        tag: '1.12.0.178'
-        commit: '6a08bd2554d69db9e7e4414c2c1de90a251c168a'
+        tag: '1.12.0.247'
+        commit: 'f654e06ba0dec179c0de9e91f98066a2ec30b6ea'
         disable-shallow-clone: true
     modules:
       - python3-requirements-binary.yaml
