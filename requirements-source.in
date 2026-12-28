@@ -15,5 +15,5 @@ requests-futures==1.1.0
 setuptools==84.2.1
 setuptools-scm==10.3.4
 urllib3==2.8.1
-vcs-versioning==2.5.0
+vcs-versioning==2.6.0
 vdf @ git+https://github.com/solsticegamestudios/vdf@f47c683c1330f0fcddec034fd49c26e41acd63f2
