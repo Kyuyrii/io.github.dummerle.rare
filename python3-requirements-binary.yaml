@@ -2,46 +2,47 @@
 name: python3-package-installation
 buildsystem: simple
 build-commands:
-- pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-  --prefix=${FLATPAK_DEST} --no-build-isolation pycryptodomex orjson ruff uv-build
+- pip3 install --verbose --exists-action=i --ignore-installed --no-deps --no-index
+  --find-links="file://${PWD}" --prefix=${FLATPAK_DEST} --no-build-isolation orjson
+  pycryptodomex ruff uv-build
 sources:
 - type: file
-  url: https://files.pythonhosted.org/packages/7d/40/094cc53126a3d22f76cdf83b6ea67338bed01d774037621a785aa8e6e5ea/orjson-3.12.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
-  sha256: 784106539f4b9d4b930e0b4eb8d45168507dae001945e71b4675a367f1e5e806
+  url: https://files.pythonhosted.org/packages/6d/31/d0cfebd456defb234414795ae7599696bf124843dfe077d0c9ece0c93554/orjson-3.13.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+  sha256: b081f0e7b600ff24513dec4ca75507fa05e904607847e386e8310d5b7b96b6c7
   only-arches:
   - aarch64
 - type: file
-  url: https://files.pythonhosted.org/packages/bc/74/89bb236deb9565f99434b13052bb40ddfcce4adf3afbfa3132ee7e421468/orjson-3.12.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  sha256: 1c680706fc8396d95e7c4c1f9482563f552137aef91b57237a3ad5aaf64629df
+  url: https://files.pythonhosted.org/packages/45/46/f8d83189ff5b7b2ff225a58c5908618cc4e86afe09e65d17a30ac68c9da4/orjson-3.13.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+  sha256: cbed5f4c4b88d94bcc36115f4c3bb3aa25da1563a5c3328aa3acebce2b083040
   only-arches:
   - x86_64
 - type: file
-  url: https://files.pythonhosted.org/packages/8c/fd/5a054543c8988d4ed7b612721d7e78a4b9bf36bc3c5ad45ef45c22d0060e/pycryptodomex-3.23.0-cp37-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
-  sha256: 43c446e2ba8df8889e0e16f02211c25b4934898384c1ec1ec04d7889c0333587
+  url: https://files.pythonhosted.org/packages/61/13/fd720f518c31f7bdcf8984f5a0f8d01014e2e044dc49932112447a4bf7ba/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+  sha256: 97dc6ea02ec1ed55dca0fbc98758ac23d0ca8ce9d7ea32d538c2851e23b8b27f
   only-arches:
   - aarch64
 - type: file
-  url: https://files.pythonhosted.org/packages/c8/a9/8862616a85cf450d2822dbd4fff1fcaba90877907a6ff5bc2672cafe42f8/pycryptodomex-3.23.0-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  sha256: f489c4765093fb60e2edafdf223397bc716491b2b69fe74367b70d6999257a5c
+  url: https://files.pythonhosted.org/packages/05/18/38963ed164a09e2de52f2f8308937254bb7c1ec42ef6a9873d793c62f1bd/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+  sha256: e340408a601003f235b50117cd16f87b2a5b4760765aafe93340eeaadeb0414d
   only-arches:
   - x86_64
 - type: file
-  url: https://files.pythonhosted.org/packages/92/32/2201fa49ba1f6c101ee321e83f051ac7a4b8d07b0ef6b4d3f2772b302275/ruff-0.16.3-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
-  sha256: 9e0b1da805eb043654645d74d5de1e5ce2edc686e40790d2b86f56d71cc06a84
+  url: https://files.pythonhosted.org/packages/0c/5b/398c0cdbd63b9e1d61993a83554e5026e3190a4337c03fc05642a0115dfc/ruff-0.17.8-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+  sha256: 587f1062e2ad0edcee1531ec91658b4fc2380c3773c7ea94db4a4d9348002efe
   only-arches:
   - aarch64
 - type: file
-  url: https://files.pythonhosted.org/packages/c7/30/4c468429ac195addc5ee1b717b6ab1b66632786737ca3b2ed3443fb0c26a/ruff-0.16.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  sha256: 294b95c4ae0cda9388525c2047778aa758d6b8d4bb876fd4e9eaa3ebc92343eb
+  url: https://files.pythonhosted.org/packages/7e/b2/8c90754ea9ee2adb2b91b2fcf9f38f5e2ca85b8f71c9dbc41f0c01c2fccb/ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+  sha256: c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824
   only-arches:
   - x86_64
 - type: file
-  url: https://files.pythonhosted.org/packages/ae/81/a842d3ac6eff17807ef627cfe099d23f3c63939b94cbf1fd94f23ae01525/uv_build-0.12.5-py3-none-manylinux_2_28_aarch64.whl
-  sha256: 413ef22ee7f0467182da9c5ea4ff844fb2bbfb623fc8d7df4b32ce458301636f
+  url: https://files.pythonhosted.org/packages/5b/cb/ed27e179d90ab19b754f61de7f4abf686e3b5c543970606b023e770efab4/uv_build-0.14.0-py3-none-manylinux_2_28_aarch64.whl
+  sha256: dc07928fae0746d1c1fe66c3cdf764ae3f69b1775769da35e5088a778cc3df41
   only-arches:
   - aarch64
 - type: file
-  url: https://files.pythonhosted.org/packages/84/a1/9c390e3178c2f12fc556e80ffd7ef0c57486daf9f6e2468106b58ab3abac/uv_build-0.12.5-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-  sha256: 1e0bf8d15464358a093165b342f0c3ceddf4c3f8d9eea9d3e4d7d4c506e72f80
+  url: https://files.pythonhosted.org/packages/b3/58/f95c51392fa074c383b947680fda92ab3cfdf9e6164c640b4b974ef5af59/uv_build-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+  sha256: 3f609ef151cd58cb8e604f99c64248279fd3c4e07a42ff08af5c9558cdcecbe3
   only-arches:
   - x86_64
