@@ -45,8 +45,8 @@ modules:
       - python3 setup.py bdist_wheel
       - python3 -m installer -p ${FLATPAK_DEST} dist/*.whl
 
-      - sed -i s/Icon=rare/Icon=io\.github\.dummerle\.rare/g misc/rare.desktop
-      - install -Dm644 misc/rare.desktop
+      - sed -i s/Icon=rare/Icon=io\.github\.dummerle\.rare/g packaging/rare.desktop
+      - install -Dm644 packaging/rare.desktop
           ${FLATPAK_DEST}/share/applications/io.github.dummerle.rare.desktop
       - install -Dm644 rare/resources/images/Rare.svg
           ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/io.github.dummerle.rare.svg
